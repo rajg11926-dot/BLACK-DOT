@@ -1,3 +1,9 @@
- package.json 
-"name": "parentguard-backend", "version": "1.0.0", "main": "server.js", "dependencies": { "express": "^4.18.2", "firebase-admin": "^11.8.0", "razorpay": "^2.9.2" },
+ "name": "parentguard-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase-admin": "^11.8.0",
+    "razorpay": "^2.9.2" 
+
 
